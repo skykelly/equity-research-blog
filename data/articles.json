@@ -1,5 +1,27 @@
 [
   {
+    "id": "gs_c398706d23",
+    "source_id": "goldman-sachs",
+    "source_name": "Goldman Sachs",
+    "title": "Why the US Economy Is Forecast to Grow Faster than Consensus Estimates",
+    "url": "https://www.goldmansachs.com/insights/articles/why-the-us-economy-is-forecast-to-grow-faster-than-consensus-estimates",
+    "published_date": "2026-11-17",
+    "summary_ko": "Goldman Sachs의 최신 글로벌 금융 시장 분석 리포트입니다.",
+    "category": "Macro & Rates",
+    "collected_at": "2026-12-02T22:15:36.221149Z"
+  },
+  {
+    "id": "gs_cc3f6562c7",
+    "source_id": "goldman-sachs",
+    "source_name": "Goldman Sachs",
+    "title": "Will the UK Economy Beat Expectations Again in 2027?",
+    "url": "https://www.goldmansachs.com/insights/articles/will-the-uk-economy-beat-expectations-again-in-2027",
+    "published_date": "2026-11-17",
+    "summary_ko": "Goldman Sachs의 최신 글로벌 금융 시장 분석 리포트입니다.",
+    "category": "AI & Technology",
+    "collected_at": "2026-12-02T22:15:36.318268Z"
+  },
+  {
     "id": "ms_9ae7fb3d8b",
     "source_id": "morgan-stanley",
     "source_name": "Morgan Stanley",
